@@ -1,0 +1,16 @@
+VENTAS HUD - Minecraft 26.3 (Fabric)
+
+COMPILAR (Windows)
+1. Instala Java 25 (JDK): https://adoptium.net
+2. Descomprime este zip.
+3. Doble clic en COMPILAR.bat (la primera vez tarda varios minutos y necesita internet).
+4. El mod queda en build\libs\ventashud-1.0.0.jar
+(Mac/Linux: ./gradlew build)
+
+INSTALAR
+1. Instala Fabric Loader para 26.3: https://fabricmc.net/use
+2. Pon en la carpeta mods: ventashud-1.0.0.jar y Fabric API para 26.3.
+
+COMANDOS
+/ventas probar  simula una venta de 1k
+/ventas reset   pone el total en cero

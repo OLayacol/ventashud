@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "ventashud",
+  "version": "1.0.0",
+  "name": "Ventas HUD",
+  "description": "Muestra cuanto has vendido y celebra cada 1k.",
+  "environment": "client",
+  "entrypoints": { "client": ["ventas.VentasMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
