@@ -6,5 +6,5 @@
   "description": "Muestra cuanto has vendido y celebra cada 1k.",
   "environment": "client",
   "entrypoints": { "client": ["ventas.VentasMod"] },
-  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
 }
